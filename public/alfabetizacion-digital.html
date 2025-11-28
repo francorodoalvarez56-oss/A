@@ -76,7 +76,7 @@
                 ¿Qué es la Alfabetización Digital?
             </h2>
             <p class="text-lg text-gray-700 leading-relaxed">
-                La alfabetización digital va más allá de saber usar una computadora o un smartphone. Es la capacidad de un individuo para encontrar, evaluar, crear y comunicar información, que requiere tanto habilidades cognitivas y técnicas, especialmente en el contexto de las tecnologías digitales. Es una habilidad esencial para la vida, el trabajo y la ciudadanía en el siglo XXI.
+                La alfabetización digital va más allá de saber usar una computadora o un smartphone. Es la capacidad de un individuo para encontrar, evaluar, crear y comunicar información, que req[...]
             </p>
         </section>
 
@@ -97,7 +97,7 @@
                     <span class="text-2xl text-blue-600 font-extrabold flex-shrink-0">2.</span>
                     <div>
                         <p class="font-semibold text-xl text-gray-800">Búsqueda y Evaluación de Información</p>
-                        <p class="text-gray-600">Capacidad para encontrar información relevante en la red y, crucialmente, evaluar su fiabilidad, veracidad y objetividad (detección de "Fake News").</p>
+                        <p class="text-gray-600">Capacidad para encontrar información relevante en la red y, crucialmente, evaluar su fiabilidad, veracidad y objetividad (detección de "Fake News").<[...]
                     </div>
                 </div>
 
@@ -139,7 +139,7 @@
 
             <div class="mt-10 flex justify-center">
                 <button id="submitQuiz" type="button" 
-                        class="bg-blue-600 text-white text-xl font-bold py-3 px-8 rounded-full hover:bg-blue-700 focus:outline-none focus:ring-4 focus:ring-blue-300 transition duration-300 disabled:opacity-50"
+                        class="bg-blue-600 text-white text-xl font-bold py-3 px-8 rounded-full hover:bg-blue-700 focus:outline-none focus:ring-4 focus:ring-blue-300 transition duration-300 disabled:op[...]"
                         disabled>
                     Ver Resultados
                 </button>
@@ -206,7 +206,7 @@
                 explanation: "Una contraseña fuerte es la primera línea de defensa para proteger tu información personal en línea."
             },
             {
-                question: "¿Qué es el 'Phishing'?",
+                question: "¿Qué es el 'Phishing'?:",
                 options: [
                     "Un tipo de software antivirus.",
                     "Un ataque que intenta obtener información confidencial (como contraseñas o datos bancarios) haciéndose pasar por una entidad de confianza.",
@@ -217,7 +217,7 @@
                 explanation: "El Phishing es un fraude que busca robar información sensible a través de engaños, generalmente por correo electrónico."
             },
             {
-                question: "¿Qué significa 'Netiqueta'?",
+                question: "¿Qué significa 'Netiqueta'?:",
                 options: [
                     "El nombre de una red social.",
                     "Un conjunto de reglas de etiqueta y buen comportamiento en línea.",
@@ -228,7 +228,7 @@
                 explanation: "La Netiqueta es el conjunto de normas de conducta que rigen la interacción en los entornos virtuales."
             },
             {
-                question: "¿Qué es un 'Derecho de Autor' en el contexto digital?",
+                question: "¿Qué es un 'Derecho de Autor' en el contexto digital?:",
                 options: [
                     "El permiso para usar cualquier imagen de Internet.",
                     "La protección legal que tienen los creadores sobre sus obras originales (textos, fotos, música, etc.).",
@@ -239,7 +239,7 @@
                 explanation: "El Derecho de Autor (o Copyright) protege legalmente las creaciones originales, limitando su uso sin permiso."
             },
             {
-                question: "¿Qué indica la 'S' en 'HTTPS' en una URL?",
+                question: "¿Qué indica la 'S' en 'HTTPS' en una URL?:",
                 options: [
                     "Que es un sitio Social.",
                     "Que la conexión es Segura y encriptada.",
@@ -250,7 +250,7 @@
                 explanation: "La 'S' indica 'Secure' (Seguro). HTTPS garantiza que la comunicación entre tu navegador y el sitio web esté encriptada."
             },
             {
-                question: "¿Qué es una 'Cookie' web?",
+                question: "¿Qué es una 'Cookie' web?:",
                 options: [
                     "Un programa malicioso que daña tu computadora.",
                     "Un pequeño archivo de datos que un sitio web guarda en tu navegador para recordar información sobre ti (preferencias, inicio de sesión, etc.).",
@@ -261,7 +261,7 @@
                 explanation: "Las cookies son inofensivas en sí mismas y se usan para mejorar la experiencia del usuario, pero a veces se usan para rastreo."
             },
             {
-                question: "¿Cuál de las siguientes es una característica de la 'Ciudadanía Digital'?",
+                question: "¿Cuál de las siguientes es una característica de la 'Ciudadanía Digital'?:",
                 options: [
                     "Tener una conexión de Internet rápida.",
                     "Participar activamente en la política a través de medios digitales.",
@@ -272,7 +272,7 @@
                 explanation: "La Ciudadanía Digital implica un uso responsable, ético y legal de la tecnología en la sociedad."
             },
             {
-                question: "¿Qué herramienta es mejor para evaluar la credibilidad de una fuente en línea?",
+                question: "¿Qué herramienta es mejor para evaluar la credibilidad de una fuente en línea?:",
                 options: [
                     "El número de 'likes' o compartidos que tiene el artículo.",
                     "La fecha de publicación y la reputación del autor o medio.",
@@ -283,7 +283,7 @@
                 explanation: "La reputación, el autor y la fecha son indicadores clave de credibilidad; los 'likes' son fácilmente manipulables."
             },
             {
-                question: "¿Cuál es el mejor hábito para mantener tu software seguro y actualizado?",
+                question: "¿Cuál es el mejor hábito para mantener tu software seguro y actualizado?:",
                 options: [
                     "Nunca instalar actualizaciones.",
                     "Instalar solo las actualizaciones de pago.",
@@ -391,4 +391,75 @@
                 resultItem.innerHTML = `
                     <p class="font-bold text-lg mb-1">${qIndex + 1}. ${q.question}</p>
                     <p class="text-sm">Tu Respuesta: <span class="${isCorrect ? 'text-green-700 font-semibold' : 'text-red-700 font-semibold'}">${userChoiceText}</span></p>
-                    <p
+                    <p class="text-sm">Respuesta Correcta: <span class="text-blue-700 font-semibold">${correctAnswerText}</span></p>
+                    <p class="mt-2 text-sm text-gray-700">${q.explanation}</p>
+                `;
+                detailedResults.appendChild(resultItem);
+            });
+
+            // Mostrar puntuación final
+            scoreDisplay.textContent = `${score}/${quizQuestions.length}`;
+
+            // Mensaje de retroalimentación según la puntuación
+            let feedback = '';
+            const pct = (score / quizQuestions.length) * 100;
+            if (pct === 100) {
+                feedback = '¡Perfecto! Tienes un conocimiento excelente sobre alfabetización digital.';
+            } else if (pct >= 80) {
+                feedback = 'Muy bien. Dominas la mayoría de los conceptos importantes.';
+            } else if (pct >= 50) {
+                feedback = 'Bien, pero hay áreas que podrías reforzar.';
+            } else {
+                feedback = 'Sigue practicando. Repasa los conceptos básicos y vuelve a intentarlo.';
+            }
+            feedbackMessage.textContent = feedback;
+
+            // Mostrar la sección de resultados con animación
+            resultsSection.classList.add('show-results');
+
+            // Deshabilitar el botón para evitar múltiples envíos
+            submitButton.disabled = true;
+
+            // Llevar al usuario a la sección de resultados
+            setTimeout(() => {
+                resultsSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            }, 200);
+        }
+
+        /**
+         * Reinicia el cuestionario para permitir volver a intentarlo.
+         */
+        function resetQuiz() {
+            // Reiniciar respuestas
+            userAnswers = new Array(quizQuestions.length).fill(null);
+
+            // Limpiar visuales y resultados
+            detailedResults.innerHTML = '';
+            feedbackMessage.innerHTML = '';
+            scoreDisplay.textContent = `--/${quizQuestions.length}`;
+            resultsSection.classList.remove('show-results');
+
+            // Volver a renderizar las preguntas (esto limpia los radios y las clases)
+            renderQuiz();
+
+            // Deshabilitar el botón hasta que se respondan todas las preguntas
+            submitButton.disabled = true;
+
+            // Llevar al usuario al inicio del cuestionario
+            const quizSection = document.getElementById('quiz');
+            if (quizSection) quizSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+
+        // Event listeners
+        submitButton.addEventListener('click', checkAnswers);
+        retryBtn.addEventListener('click', resetQuiz);
+
+        // Inicializar el cuestionario al cargar la página
+        document.addEventListener('DOMContentLoaded', () => {
+            renderQuiz();
+            // Asegurar estado inicial del botón
+            submitButton.disabled = true;
+        });
+    </script>
+</body>
+</html>
